@@ -1,0 +1,10 @@
+{
+  "name": "Scraps",
+  "type": "python",
+  "entry": "server.py",
+  "port": 4747,
+  "open": "http://localhost:4747",
+  "install": "python3.13 -m venv .venv && .venv/bin/pip install -r requirements.txt",
+  "run": ".venv/bin/python server.py",
+  "description": "Lightweight inbox of parked snippets — captured via /park, opened in coauthor for deeper work."
+}

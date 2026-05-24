@@ -1,0 +1,7 @@
+items/
+archive/
+working/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
